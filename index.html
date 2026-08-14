@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Real Estate</title>
+      <link rel="stylesheet" href="assets/css/style.css">
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+      <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  </head>
+  <body>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-dark">
+      <div class="container">
+        <div class="main-logo">
+                  <img src="assets/images/logo-main.png" alt="Snaphomz">
+                </div>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarText" aria-controls="navbarText" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-end" id="navbarText">
+          <ul class="navbar-nav mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link" aria-current="page" href="buy.html">Buy</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Sell</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Agents</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Blog</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Sign In</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <main class="">
+        <main>
+          <div class="main-banner">
+            <img src="assets/images/banner1.png" class="" alt="banner">
+
+            <div class="banner-text">
+              <div class="hero-eyebrow mb-2"><svg  xmlns="http://www.w3.org/2000/svg" width="24" height="24"  
+                fill="currentColor" viewBox="0 0 24 24" >
+                <path d="M21 6h-2V4c0-1.1-.9-2-2-2H7c-1.1 0-2 .9-2 2v6H3c-1.1 0-2 .9-2 2v9c0 .55.45 1 1 1h20c.55 0 1-.45 1-1V8c0-1.1-.9-2-2-2m0 14h-7v-5h-4v5H3v-8h3c.55 0 1-.45 1-1V4h10v3c0 .55.45 1 1 1h3z"></path><path d="M9 10h2v2H9zm0-4h2v2H9zm-4 8h2v2H5zm12 0h2v2h-2zm0-4h2v2h-2zm-4-4h2v2h-2zm0 4h2v2h-2z"></path>
+                </svg>
+                AI Real Estate Platform</div>
+              <h1 class="hero-title">Find. Buy. Live. <br><span class="text-primary">Your Perfect Home</span></h1>
+              <p class="fw-medium">
+                Spanhomz brings you premium real estate solutions<br>
+                with trust, transparency & unmatched service.
+              </p>
+              <div class="hero-cta-row d-flex align-items-center gap-4 flex-wrap">
+                <input type="text" placeholder="Enter an address, neighborhood, city, or ZIP code">
+                <a href="#" class="btn-primary">Find My Home →</a>
+                
+              </div>
+
+              <div class="services">
+                <ul class="service-list">
+                  <li>
+                    <div class="d-flex align-items-center gap-3">
+                      <div>
+                        <svg  xmlns="http://www.w3.org/2000/svg" width="24" height="24"  
+                          fill="currentColor" viewBox="0 0 24 24" >
+                          <path d="m15.67 12.36-.42-.73a.64.64 0 0 0-.88-.23l-.34.2c-.29-.25-.62-.44-.97-.57v-.39c0-.35-.29-.64-.64-.64h-.84c-.35 0-.64.29-.64.64v.39c-.35.13-.68.32-.97.57l-.34-.2a.65.65 0 0 0-.88.23l-.42.73c-.18.31-.07.7.23.88l.33.19c-.04.19-.05.38-.05.57s.02.38.05.57l-.33.19c-.31.18-.41.57-.23.88l.42.73c.18.3.57.41.88.23l.34-.2c.29.25.62.44.97.57v.39c0 .35.29.64.64.64h.84c.35 0 .64-.29.64-.64v-.39c.35-.13.68-.32.97-.57l.34.2c.31.18.7.07.88-.23l.42-.73c.18-.31.07-.7-.23-.88l-.33-.19c.04-.19.05-.38.05-.57s-.02-.38-.05-.57l.33-.19c.31-.18.41-.57.23-.88M12 15.54c-.84 0-1.55-.71-1.55-1.55s.71-1.55 1.55-1.55 1.55.71 1.55 1.55-.71 1.55-1.55 1.55"></path><path d="m19.94 7.68-.03-.09a.8.8 0 0 0-.2-.29l-5-5c-.09-.09-.19-.15-.29-.2l-.09-.03a.9.9 0 0 0-.27-.05c-.02 0-.04-.01-.06-.01H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2v-12s-.01-.04-.01-.06c0-.09-.02-.17-.05-.26ZM6 20V4h7v4c0 .55.45 1 1 1h4v11z"></path>
+                          </svg>
+                      </div>
+                      <div  class="flex-fill fw-medium">
+                        <h4 class="mb-1">100+</h4>
+                        <p class="mb-0">Project Delivered</p>
+
+                      </div>
+                    </div>
+                  </li>
+                  <li>
+                    <div class="d-flex align-items-center gap-3">
+                      <div>
+                        <svg  xmlns="http://www.w3.org/2000/svg" width="24" height="24"  
+                        fill="currentColor" viewBox="0 0 24 24" >
+                        <path d="M21 4c0-1.1-.9-2-2-2H9c-1.1 0-2 .9-2 2v6H5c-1.1 0-2 .9-2 2v9c0 .55.45 1 1 1h16c.55 0 1-.45 1-1zM5 12h6v8H5zm14 8h-6v-8c0-1.1-.9-2-2-2H9V4h10z"></path><path d="M11 6h2v2h-2zm4 0h2v2h-2zm0 4.03h2V12h-2zM15 14h2v2h-2zm-8 0h2v2H7z"></path>
+                        </svg>
+                      </div>
+                      <div  class="flex-fill fw-medium">
+                        <h4 class="mb-1">25M+ Sq.Ft.</h4>
+                        <p class="mb-0">Total Delivered</p>
+
+                      </div>
+                    </div>
+                  </li>
+                  <li>
+                    <div class="d-flex align-items-center gap-3">
+                      <div>
+                      <svg  xmlns="http://www.w3.org/2000/svg" width="24" height="24"  
+                        fill="currentColor" viewBox="0 0 24 24" >
+                        <path d="M19.07 4.93c-.45-.45-.95-.86-1.48-1.22-.54-.36-1.11-.67-1.7-.92-.6-.26-1.24-.45-1.88-.58-1.31-.27-2.72-.27-4.03 0-.64.13-1.27.33-1.88.58-.59.25-1.16.56-1.7.92-.53.36-1.03.77-1.48 1.22s-.86.95-1.22 1.48c-.36.54-.67 1.11-.92 1.7-.26.6-.45 1.24-.58 1.88-.13.66-.2 1.34-.2 2.01s.07 1.35.2 2.01c.13.64.33 1.27.58 1.88.25.59.56 1.16.92 1.7.36.53.77 1.03 1.22 1.48s.95.86 1.48 1.22c.54.36 1.11.67 1.7.92.6.26 1.24.45 1.88.58.66.13 1.33.2 2.01.2s1.36-.07 2.01-.2c.64-.13 1.27-.33 1.88-.58.59-.25 1.16-.56 1.7-.92.53-.36 1.03-.77 1.48-1.22s.86-.95 1.22-1.48c.36-.54.67-1.11.92-1.7.26-.6.45-1.24.58-1.88.13-.66.2-1.34.2-2.01h-2a7.85 7.85 0 0 1-.63 3.11c-.2.47-.45.93-.74 1.36-.29.42-.62.82-.98 1.18s-.76.69-1.18.98c-.43.29-.89.54-1.36.74-.48.2-.99.36-1.5.47-1.05.21-2.18.21-3.23 0a8 8 0 0 1-1.5-.47c-.47-.2-.93-.45-1.36-.74-.42-.29-.82-.62-1.18-.98s-.69-.76-.98-1.18c-.29-.43-.54-.89-.74-1.36-.2-.48-.36-.99-.47-1.5A8 8 0 0 1 3.97 12a7.85 7.85 0 0 1 .63-3.11c.2-.47.45-.93.74-1.36.29-.42.62-.82.98-1.18s.76-.69 1.18-.98c.43-.29.89-.54 1.36-.74.48-.2.99-.36 1.5-.47 1.05-.21 2.18-.21 3.23 0 .51.11 1.02.26 1.5.47.47.2.93.45 1.36.74.42.29.82.62 1.18.98.17.17.32.34.48.52L15.98 9h6V3l-2.45 2.45c-.15-.18-.31-.36-.48-.52Z"></path><path d="M10.57 14.47V9.53H8.53v.93h.95v4.01zm3.87-4.7c-.32-.21-.68-.32-1.08-.32s-.76.11-1.08.32-.57.51-.75.89-.27.83-.27 1.33.09.95.28 1.33c.18.38.44.68.76.9.32.21.68.32 1.08.32s.76-.11 1.07-.32.56-.51.75-.89c.18-.38.28-.83.28-1.34s-.09-.96-.28-1.34c-.18-.38-.44-.68-.75-.89Zm-.2 3.09c-.08.24-.2.41-.35.53s-.33.18-.53.18-.38-.06-.54-.18-.27-.3-.35-.53q-.12-.345-.12-.87c0-.525.04-.63.12-.87.08-.23.19-.41.35-.53.15-.12.33-.17.53-.17s.39.06.54.18.27.29.35.53.12.52.12.87-.04.63-.12.86"></path>
+                        </svg>
+                      </div>
+                      <div  class="flex-fill fw-medium">
+                        <h4 class="mb-1">10+</h4>
+                        <p class="mb-0">Years of Experience</p>
+                      </div>
+                    </div>
+                  </li>
+                </ul>
+              </div>
+
+            </div>
+          </div>
+        </main>
+
+        <div class="main-swiper">
+            <div class="section-header">
+          <h2>New To Market Homes</h2>
+          <a href="#" class="see-all">See all ›</a>
+          </div>
+          <div class="homes-grid" id="homesGrid"></div>        
+
+        </div>
+
+        <section class="why-section">
+  <div class="">
+
+      <div class="section-heading">
+          <span>WHY CHOOSE US</span>
+          <h2>We Make It Easy</h2>
+          <p>
+              From selecting the right property to handing over the keys,<br>
+              we're with you at every step.
+          </p>
+      </div>
+
+      <div class="features">
+
+          <div class="feature-item">
+              <div class="icon-box">
+                  <svg  xmlns="http://www.w3.org/2000/svg" width="24" height="24"  
+fill="currentColor" viewBox="0 0 24 24" >
+<path d="M16 10c0-2.21-1.79-4-4-4s-4 1.79-4 4 1.79 4 4 4 4-1.79 4-4m-6 0c0-1.1.9-2 2-2s2 .9 2 2-.9 2-2 2-2-.9-2-2"></path><path d="M11.42 21.81c.17.12.38.19.58.19s.41-.06.58-.19c.3-.22 7.45-5.37 7.42-11.82 0-4.41-3.59-8-8-8s-8 3.59-8 8c-.03 6.44 7.12 11.6 7.42 11.82M12 4c3.31 0 6 2.69 6 6 .02 4.44-4.39 8.43-6 9.74-1.61-1.31-6.02-5.29-6-9.74 0-3.31 2.69-6 6-6"></path>
+</svg>
+              </div>
+
+              <div class="feature-content">
+                  <h3>Expert Guidance</h3>
+                  <p>
+                      Our real estate experts<br>
+                      guide you at every step
+                  </p>
+              </div>
+          </div>
+
+          <div class="feature-item">
+              <div class="icon-box">
+                  <svg  xmlns="http://www.w3.org/2000/svg" width="24" height="24"  
+fill="currentColor" viewBox="0 0 24 24" >
+<path d="m20.42 6.11-7.97-4c-.28-.14-.62-.14-.9 0l-7.97 4c-.31.15-.51.45-.55.79-.01.11-.96 10.76 8.55 15.01a.98.98 0 0 0 .82 0C21.91 17.66 20.97 7 20.95 6.9a.98.98 0 0 0-.55-.79ZM12 19.9C5.26 16.63 4.94 9.64 5 7.64l7-3.51 7 3.51c.04 1.99-.33 9.02-7 12.26"></path><path d="m11 12.59-1.29-1.3-1.42 1.42 2.71 2.7 4.71-4.7-1.42-1.42z"></path>
+</svg>
+              </div>
+
+              <div class="feature-content">
+                  <h3>Verified Properties</h3>
+                  <p>
+                      100% verified properties<br>
+                      with legal clarity
+                  </p>
+              </div>
+          </div>
+
+          <div class="feature-item">
+              <div class="icon-box">
+                  <svg  xmlns="http://www.w3.org/2000/svg" width="24" height="24"  
+fill="currentColor" viewBox="0 0 24 24" >
+<path d="m21.49 8.73-1.91-1.1v-2.2c0-.55-.45-1-1-1h-2.2l-1.1-1.91a1 1 0 0 0-1.37-.37l-1.21.7-.7.41-.7-.41-1.2-.7c-.48-.28-1.09-.11-1.37.37l-1.1 1.91h-2.2c-.55 0-1 .45-1 1v2.2l-1.91 1.1a1 1 0 0 0-.37 1.37l.7 1.2.41.7-1.1 1.91a1 1 0 0 0 .37 1.37l1.2.7.71.41v2.2c0 .55.45 1 1 1h2.2l.41.71.7 1.2c.19.32.52.5.87.5.17 0 .34-.04.5-.13l1.2-.7.7-.41.7.41 1.21.7c.23.13.5.17.76.1s.47-.24.61-.47l.7-1.2.41-.7h2.2c.55 0 1-.45 1-1v-2.2l.71-.41 1.2-.7c.48-.28.64-.89.37-1.37l-.7-1.21-.41-.7.41-.7.7-1.2c.28-.48.11-1.09-.37-1.37Zm-2.21 5.51-.79.46-.42.24-.5.29v2.35h-2.35l-.83 1.44-.35.6-.34-.2-.99-.57-.21-.12-.5-.29-.5.29-.41.24-.8.46-.34.2-.66-1.13-.53-.91H6.41v-2.35l-.5-.29-.42-.24-.79-.46-.34-.2.2-.34.99-1.71-.29-.5-.89-1.54 1.54-.89.5-.29V6.43h2.35l.98-1.7.2-.34 1.54.89.5.29.5-.29 1.15-.67.05-.03.34-.2.62 1.08.56.96h2.35v2.35l.5.29.42.25.78.45.34.2-.58 1.01-.6 1.04.39.68.79 1.37-.34.2Z"></path><path d="m14.2 7.4-3 4-3 4 .8.6.8.6 3-4 3-4L15 8zm.3 5.6a1.5 1.5 0 1 0 0 3 1.5 1.5 0 1 0 0-3m-5-5a1.5 1.5 0 1 0 0 3 1.5 1.5 0 1 0 0-3"></path>
+</svg>
+              </div>
+
+              <div class="feature-content">
+                  <h3>Best Prices</h3>
+                  <p>
+                      Get the best deals &<br>
+                      value for your money
+                  </p>
+              </div>
+          </div>
+
+          <div class="feature-item">
+              <div class="icon-box">
+                  <svg  xmlns="http://www.w3.org/2000/svg" width="24" height="24"  
+fill="currentColor" viewBox="0 0 24 24" >
+<path d="M20.24 4.76c-2.3-2.29-5.87-2.35-8.24-.19-2.37-2.16-5.93-2.09-8.24.2-2.36 2.37-2.36 6.07 0 8.43l7.53 7.52c.2.19.45.29.71.29s.51-.1.71-.29l7.53-7.52c2.36-2.36 2.36-6.06 0-8.43ZM12 18.59l-6.82-6.81a3.92 3.92 0 0 1 0-5.6C5.97 5.39 6.98 5 7.99 5s2.02.39 2.8 1.18l.5.5-2.38 2.39c-.51.52-.51 1.36 0 1.88.49.49 1.13.73 1.77.73s1.28-.24 1.77-.73l1.64-1.64 3.59 3.59-1.04 1.04-2.3-2.3-.71.71 2.3 2.3-.79.79-2.3-2.3-.71.71 2.3 2.3-.79.79-2.29-2.29-.71.71 2.29 2.29-.94.94Zm6.82-6.81-.42.42-3.59-3.59 1.24-1.24-.71-.71-3.59 3.59c-.58.58-1.54.58-2.12 0a.33.33 0 0 1 0-.47l3.42-3.44.16-.16c1.57-1.57 4.04-1.57 5.62 0 1.57 1.58 1.57 4.04 0 5.6Z"></path>
+</svg>
+              </div>
+
+              <div class="feature-content">
+                  <h3>End-to-End Support</h3>
+                  <p>
+                      From booking to<br>
+                      possession, we handle all
+                  </p>
+              </div>
+          </div>
+
+          <div class="feature-item">
+              <div class="icon-box">
+                  <svg  xmlns="http://www.w3.org/2000/svg" width="24" height="24"  
+fill="currentColor" viewBox="0 0 24 24" >
+<path d="m21.49 7.13-9-5a.99.99 0 0 0-.97 0l-9.01 5C2.19 7.31 2 7.64 2 8v3c0 .55.45 1 1 1h2v4H3c-.55 0-1 .45-1 1v4c0 .55.45 1 1 1h18c.55 0 1-.45 1-1v-4c0-.55-.45-1-1-1h-2v-4h2c.55 0 1-.45 1-1V8a1 1 0 0 0-.51-.87M7 12h2v4H7zm6 0v4h-2v-4zm7 6v2H4v-2zm-3-2h-2v-4h2zm3-6H4V8.59l8-4.44 8 4.44z"></path><path d="M12 6a1.5 1.5 0 1 0 0 3 1.5 1.5 0 1 0 0-3"></path>
+</svg>
+              </div>
+
+              <div class="feature-content">
+                  <h3>Loan Assistance</h3>
+                  <p>
+                      Hassle-free home loan<br>
+                      support
+                  </p>
+              </div>
+          </div>
+
+          <div class="feature-item">
+              <div class="icon-box">
+                  <svg  xmlns="http://www.w3.org/2000/svg" width="24" height="24"  
+fill="currentColor" viewBox="0 0 24 24" >
+<path d="M20 8h-5.61l1.12-3.37c.2-.61.1-1.28-.27-1.8-.38-.52-.98-.83-1.62-.83h-1.61c-.3 0-.58.13-.77.36L6.54 8H4.01c-1.1 0-2 .9-2 2v9c0 1.1.9 2 2 2h13.31a2 2 0 0 0 1.87-1.3l2.76-7.35c.04-.11.06-.23.06-.35v-2c0-1.1-.9-2-2-2ZM6 19H4v-9h2zm14-7.18L17.31 19H8V9.36L12.47 4h1.15l-1.56 4.68a1.01 1.01 0 0 0 .95 1.32h7v1.82Z"></path>
+</svg>
+              </div>
+
+              <div class="feature-content">
+                  <h3>Trusted by 1000+</h3>
+                  <p>
+                      We're proud of our<br>
+                      happy customers
+                  </p>
+              </div>
+          </div>
+
+      </div>
+  </div>
+        </section>
+
+        <section class="properties">
+          <div class="properties__header">
+            <div>
+              <h2>Featured Properties</h2>
+              <p>Handpicked properties for you</p>
+            </div>
+            <a href="#" class="view-all">View All <span>&rarr;</span></a>
+          </div>
+
+          <div class="swiper propertySwiper">
+            <div class="swiper-wrapper">
+
+              <div class="swiper-slide">
+                <article class="card">
+                  <div class="card__image">
+                    <img src="https://images.unsplash.com/photo-1560184897-ae75f418493e?auto=format&fit=crop&w=600&q=80" alt="3 BHK Apartment in Hitech City">
+                    <span class="badge badge--sale">For Sale</span>
+                  </div>
+                  <div class="card__body">
+                    <h3>3 BHK Apartment</h3>
+                    <p class="card__location">Hitech City, Hyderabad</p>
+                    <p class="card__price">&#8377;1.25 Cr</p>
+                    <ul class="card__meta">
+                      <li>&#128716; 3</li>
+                      <li>&#128703; 3</li>
+                      <li>&#128207; 1650 sqft</li>
+                    </ul>
+                  </div>
+                </article>
+              </div>
+
+              <div class="swiper-slide">
+                <article class="card">
+                  <div class="card__image">
+                    <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=600&q=80" alt="2 BHK Apartment in Gachibowli">
+                    <span class="badge badge--rent">For Rent</span>
+                  </div>
+                  <div class="card__body">
+                    <h3>2 BHK Apartment</h3>
+                    <p class="card__location">Gachibowli, Hyderabad</p>
+                    <p class="card__price">&#8377;28,000/mo</p>
+                    <ul class="card__meta">
+                      <li>&#128716; 2</li>
+                      <li>&#128703; 2</li>
+                      <li>&#128207; 1200 sqft</li>
+                    </ul>
+                  </div>
+                </article>
+              </div>
+
+              <div class="swiper-slide">
+                <article class="card">
+                  <div class="card__image">
+                    <img src="https://images.unsplash.com/photo-1613977257363-707ba9348227?auto=format&fit=crop&w=600&q=80" alt="4 BHK Villa in Kokapet">
+                    <span class="badge badge--sale">For Sale</span>
+                  </div>
+                  <div class="card__body">
+                    <h3>4 BHK Villa</h3>
+                    <p class="card__location">Kokapet, Hyderabad</p>
+                    <p class="card__price">&#8377;2.75 Cr</p>
+                    <ul class="card__meta">
+                      <li>&#128716; 4</li>
+                      <li>&#128703; 4</li>
+                      <li>&#128207; 3800 sqft</li>
+                    </ul>
+                  </div>
+                </article>
+              </div>
+
+              <div class="swiper-slide">
+                <article class="card">
+                  <div class="card__image">
+                    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=600&q=80" alt="3 BHK Apartment in Madhapur">
+                    <span class="badge badge--rent">For Rent</span>
+                  </div>
+                  <div class="card__body">
+                    <h3>3 BHK Apartment</h3>
+                    <p class="card__location">Madhapur, Hyderabad</p>
+                    <p class="card__price">&#8377;36,000/mo</p>
+                    <ul class="card__meta">
+                      <li>&#128716; 3</li>
+                      <li>&#128703; 3</li>
+                      <li>&#128207; 2800 sqft</li>
+                    </ul>
+                  </div>
+                </article>
+              </div>
+
+              <div class="swiper-slide">
+                <article class="card">
+                  <div class="card__image">
+                    <img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994?auto=format&fit=crop&w=600&q=80" alt="5 BHK Villa in Jubilee Hills">
+                    <span class="badge badge--sale">For Sale</span>
+                  </div>
+                  <div class="card__body">
+                    <h3>5 BHK Villa</h3>
+                    <p class="card__location">Jubilee Hills, Hyderabad</p>
+                    <p class="card__price">&#8377;4.10 Cr</p>
+                    <ul class="card__meta">
+                      <li>&#128716; 5</li>
+                      <li>&#128703; 5</li>
+                      <li>&#128207; 4500 sqft</li>
+                    </ul>
+                  </div>
+                </article>
+              </div>
+
+            </div>
+
+            <div class="swiper-pagination"></div>
+          </div>
+        </section>
+<section class="faq-section py-5">
+    <div class="container">
+
+        <div class="text-center mb-5">
+            <h2 class="faq-title">
+                Frequently Asked Questions
+            </h2>
+
+            <p class="faq-subtitle">
+                These are the most commonly asked questions about Snaphomz.
+            </p>
+        </div>
+
+        <div class="accordion faq-accordion" id="faqAccordion">
+
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed"
+                            type="button"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#faq1">
+
+                        <div class="faq-icon">
+                            <i class="fa-solid fa-house"></i>
+                        </div>
+
+                        <span class="faq-text">
+                            What is Snaphomz and how does it work?
+                        </span>
+                    </button>
+                </h2>
+
+                <div id="faq1"
+                     class="accordion-collapse collapse"
+                     data-bs-parent="#faqAccordion">
+
+                    <div class="accordion-body">
+                        Snaphomz helps users search, compare and discover properties using smart tools and AI-powered recommendations.
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed"
+                            type="button"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#faq2">
+
+                        <div class="faq-icon">
+                            <i class="fa-solid fa-dollar-sign"></i>
+                        </div>
+
+                        <span class="faq-text">
+                            Is Snaphomz free to use?
+                        </span>
+                    </button>
+                </h2>
+
+                <div id="faq2"
+                     class="accordion-collapse collapse"
+                     data-bs-parent="#faqAccordion">
+
+                    <div class="accordion-body">
+                        Yes, users can search properties and access many features free of cost.
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed"
+                            type="button"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#faq3">
+
+                        <div class="faq-icon">
+                            <i class="fa-solid fa-user"></i>
+                        </div>
+
+                        <span class="faq-text">
+                            Do I still need a real estate agent?
+                        </span>
+                    </button>
+                </h2>
+
+                <div id="faq3"
+                     class="accordion-collapse collapse"
+                     data-bs-parent="#faqAccordion">
+
+                    <div class="accordion-body">
+                        Snaphomz simplifies the process, but you can still work with an agent if needed.
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+      </main>
+
+        <footer>
+          <div class="footer-top">
+            <div class="footer-brand">
+              <div style="font-family:'Playfair Display',serif; font-size:20px; font-weight:700; color:var(--white);">Snap<span style="color:var(--accent);">homz</span></div>
+              <p>Making real estate simple, fast, and seamless.</p>
+              <div class="social-links">
+                <a href="#" class="social-link"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#" class="social-link"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="#" class="social-link"><i class="fa-brands fa-google"></i></a>
+                <a href="#" class="social-link"><i class="fa-brands fa-tiktok"></i></a>
+                <a href="#" class="social-link"><i class="fa-brands fa-x-twitter"></i></a>
+              </div>
+            </div>
+            <div class="footer-col">
+              <h4>Company</h4>
+              <ul>
+                <li><a href="#">About us</a></li>
+                <li><a href="#">Career</a></li>
+                <li><a href="#">Investor</a></li>
+                <li><a href="#">Blog</a></li>
+                <li><a href="#">Work With Us</a></li>
+              </ul>
+            </div>
+            <div class="footer-col">
+              <h4>Contact</h4>
+              <ul>
+                <li><a href="#">Help and Support</a></li>
+                <li><a href="#">FAQ</a></li>
+                <li><a href="#">Email</a></li>
+                <li><a href="#">Do Not Sell My Info</a></li>
+              </ul>
+            </div>
+            <div class="footer-col">
+              <h4>Legal</h4>
+              <ul>
+                <li><a href="#">Terms and Conditions</a></li>
+                <li><a href="#">Privacy Policy</a></li>
+                <li><a href="#">Cookie Policy</a></li>
+                <li><a href="#">Offer Terms</a></li>
+                <li><a href="#">Disclosure</a></li>
+              </ul>
+            </div>
+          </div>
+          <div class="footer-bottom">
+            <span>© Snaphomz Inc. 2026 · NMLS ID: 2790448</span>
+            <span style="font-size:12px; color:#444; max-width:500px; text-align:right;">Disclaimer: Information, tools, and calculators provided on Snaphomz are for informational and illustrative purposes only and do not constitute financial, legal, or lending advice.</span>
+          </div>
+        </footer>
+      
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="assets/js/script.js"></script>
+
+  </body>
+</html>
